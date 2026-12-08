@@ -1,0 +1,4 @@
+# Only needed for notebooks / extra analysis (the app does not import these)
+matplotlib>=3.8
+seaborn>=0.13
+geopandas>=0.14   # for GTFS shapes.txt analysis
